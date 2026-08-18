@@ -67,10 +67,10 @@
 ## 📊 GitHub Activity & Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ldk-hub&show_icons=true&theme=radical&hide_border=true&title_color=D97757&icon_color=D97757&text_color=9E9E9E&bg_color=0D1117" height="160" alt="ldk-hub GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=ldk-hub&theme=radical&hide_border=true&border_radius=5&background=0D1117&ring=D97757&fire=D97757&currStreakLabel=D97757" height="160" alt="ldk-hub GitHub Streak" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=ldk-hub&show_icons=true&theme=radical&hide_border=true&title_color=D97757&icon_color=D97757&text_color=9E9E9E&bg_color=0D1117" height="165" alt="ldk-hub GitHub Stats" />
+  <img src="https://streak-stats.demolab.com/?user=ldk-hub&theme=radical&hide_border=true&border_radius=5&background=0D1117&ring=D97757&fire=D97757&currStreakLabel=D97757" height="165" alt="ldk-hub GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ldk-hub&layout=compact&theme=radical&hide_border=true&title_color=D97757&text_color=9E9E9E&bg_color=0D1117" height="140" alt="Top Languages" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ldk-hub&layout=compact&theme=radical&hide_border=true&title_color=D97757&text_color=9E9E9E&bg_color=0D1117" height="145" alt="Top Languages" />
 </div>
