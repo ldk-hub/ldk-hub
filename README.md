@@ -29,7 +29,7 @@
 
 | 프로젝트 | 문제 정의 (Problem) | 핵심 아키텍처 및 해결책 (Engineering Solution) | 핵심 지표 및 운영 특징 | 링크 |
 |:---:|---|---|---|:---:|
-| **📰 [AI위클리](https://ldk-hub.github.io/ai-weekly/)**<br><sub>AI Weekly</sub> | 쏟아지는 AI 정보 피로감, LLM 요약 시 환각(Hallucination) 및 오픈소스 공급망 악성 코드 위험 | • **8개 매체 결정적 수집** + 사실 메타데이터(Stars·URL·날짜) **Hard Override로 환각 0% 격리**<br>• 설치 진입점 정적 스캐너(`scan-install-entry.js`)로 **공급망 악성 패키지 2건 탐지·차단**<br>• `--validate` 품질 게이트, 3체급(헤비·미들·라이트) 스타보드 및 **`evidence/` 증빙 기반 벤치마크** | • **5대 탭** (플러그인·뉴스·스타보드·라운지·점유율/성능)<br>• **620개** 오픈소스 시계열 추적<br>• GitHub Actions 무인 자동화 & 한/영(`EN/KO`) 전환 | [Live](https://ldk-hub.github.io/ai-weekly/)<br>[GitHub](https://github.com/ldk-hub/ai-weekly)<br>[Review](https://ldk-hub.github.io/project/ai/ai-weekly-review/) |
+| **📰 [AI위클리](https://ldk-hub.github.io/ai-weekly/)**<br><sub>AI Weekly</sub> | 쏟아지는 AI 정보 피로감, LLM 요약 시 환각(Hallucination) 및 오픈소스 공급망 악성 코드 위험 | • **8개 매체 결정적 수집** + 사실 메타데이터(Stars·URL·날짜) **Hard Override로 환각 0% 격리**<br>• 설치 진입점 정적 스캐너(`scan-install-entry.js`) 및 **비정상 스타 급증 감지(`isSuspiciousVelocity`)**<br>• `--validate` 품질 게이트, 3체급 스타보드 및 **`evidence/` 증빙 기반 벤치마크**<br>• **Signal Terminal (Dark) & Editorial Weekly (Light)** 듀얼 디자인 시스템 | • **4대 핵심 탭** (플러그인·뉴스·스타보드·점유율/성능)<br>• **610+개** 오픈소스 시계열 원장 추적<br>• GitHub Actions 무인 자동화, WCAG AA/AAA 준수 & 한/영(`EN/KO`) 전환<br>• 360px~1440px 반응형 모바일 최적화 (가로 넘침 0건) | [Live](https://ldk-hub.github.io/ai-weekly/)<br>[GitHub](https://github.com/ldk-hub/ai-weekly)<br>[Review](https://ldk-hub.github.io/project/ai/ai-weekly-review/) |
 | **🎮 [BMAD Monitor](https://github.com/ldk-hub/bmad-2d-monitor)**<br><sub>2.5D AI Monitor</sub> | 텍스트 로그 중심의 다중 AI 에이전트 협업 상태 가시성 부족 및 DOM 렌더링 프레임 저하 | • **Konva.js(2D Canvas)** 기반 가상 오피스 뷰어로 DOM 리플로우 병목 해소<br>• 동적 Y좌표 기반 **Y-Sorting 깊이 정렬** 및 **FSM 상태-모션 동기화**<br>• Spring AI + PostgreSQL `pgvector` 기반 사고 로그 벡터 유사도 검색 | • **60FPS** 실시간 픽셀아트 렌더링<br>• 에이전트 상태 전이 무결성 및 코사인 유사도 로그 추적 | [GitHub](https://github.com/ldk-hub/bmad-2d-monitor)<br>[Review](https://ldk-hub.github.io/project/ai/bmad-ai-monitor-system/) |
 | **📊 [DashBoard](https://github.com/ldk-hub/DashBoard)**<br><sub>Integrated Ops</sub> | 상용 DB 라이선스 부담, 다중 테이블 조회 시 JPA N+1 병목 및 외부 서드파티 API 결합도 | • **Oracle ➔ PostgreSQL** 전면 이관 및 JPA **`Fetch Join` N+1 최적화**<br>• 서드파티 API **Spring Boot Proxy 캡슐화**로 CORS 및 외부 의존성 격리<br>• `SpotBugs` 정적 보안 취약점 6건 패치 & WebSocket 실시간 메트릭 관제 | • 이기종 DB 무중단 전환 완료<br>• 다중 서브시스템 실시간 하드웨어 자원 관제 | [GitHub](https://github.com/ldk-hub/DashBoard)<br>[Review](https://ldk-hub.github.io/%EB%8C%80%EC%8B%9C%EB%B3%B4%EB%93%9C/realtime_system/) |
 
@@ -58,6 +58,7 @@
 ![Spring AI](https://img.shields.io/badge/Spring_AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Vite 8](https://img.shields.io/badge/Vite_8-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Vue / Nuxt 3](https://img.shields.io/badge/Nuxt_3_%2F_Vue_3-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
